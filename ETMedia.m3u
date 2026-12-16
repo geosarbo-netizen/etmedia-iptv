@@ -46,13 +46,13 @@ https://etm.etmedia.tv/st_peterburg/video.m3u8
 https://etm.etmedia.tv/perviy_veg/video.m3u8
 #EXTINF:-1 tvg-id="309" tvg-name="Аппетитный HD" tvg-chno="43",Аппетитный HD
 https://etm.etmedia.tv/appetitniy_hd/video.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="FoodTime HD (Еда Премиум)" tvg-chno="44",FoodTime HD (Еда Премиум)
+#EXTINF:-1 tvg-id="39" tvg-name="FoodTime HD" tvg-chno="44",FoodTime HD
 https://etm.etmedia.tv/eda_hd/video.m3u8
 #EXTINF:-1 tvg-id="40" tvg-name="Дом Кино Премиум HD" tvg-chno="46",Дом Кино Премиум HD
 https://etm.etmedia.tv/dom_kino_premium_hd/video.m3u8
 #EXTINF:-1 tvg-id="41" tvg-name="КИНОСЕРИЯ HD" tvg-chno="48",КИНОСЕРИЯ HD
 https://etm.etmedia.tv/kinoseria/video.m3u8
-#EXTINF:-1 tvg-id="48" tvg-name="Детский (Уникум)" tvg-chno="56",Детский (Уникум)
+#EXTINF:-1 tvg-id="48" tvg-name="Детский" tvg-chno="56",Детский
 https://etm.etmedia.tv/detskiy/video.m3u8
 #EXTINF:-1 tvg-id="50" tvg-name="Мультиландия" tvg-chno="60",Мультиландия
 https://etm.etmedia.tv/multilandia/video.m3u8
@@ -60,6 +60,10 @@ https://etm.etmedia.tv/multilandia/video.m3u8
 https://etm.etmedia.tv/baby_time/video.m3u8
 #EXTINF:-1 tvg-id="32" tvg-name="Оружие" tvg-chno="64",Оружие
 https://etm.etmedia.tv/oruzhie/video.m3u8
+#EXTINF:-1 tvg-id="320" tvg-name="Classic Music HD" tvg-chno="66",Classic Music HD
+https://etm.etmedia.tv/classic_music/video.m3u8
+#EXTINF:-1 tvg-id="321" tvg-name="Jazz Jazz HD" tvg-chno="68",Jazz Jazz HD
+https://etm.etmedia.tv/jazz_jazz/video.m3u8
 #EXTINF:-1 tvg-id="36" tvg-name="Terra HD" tvg-chno="70",Terra HD
 https://etm.etmedia.tv/national_geographic_hd/video.m3u8
 #EXTINF:-1 tvg-id="38" tvg-name="Сапфир HD" tvg-chno="72",Сапфир HD
@@ -70,7 +74,7 @@ https://etm.etmedia.tv/fox_hd/video.m3u8
 https://etm.etmedia.tv/art/video.m3u8
 #EXTINF:-1 tvg-id="68" tvg-name="Психология 21" tvg-chno="76",Психология 21
 https://etm.etmedia.tv/psychology_21/video.m3u8
-#EXTINF:-1 tvg-id="69" tvg-name="FON Music (ТНТ Music)" tvg-chno="78",FON Music (ТНТ Music)
+#EXTINF:-1 tvg-id="69" tvg-name="FON Music" tvg-chno="78",FON Music
 https://etm.etmedia.tv/tnt_music/video.m3u8
 #EXTINF:-1 tvg-id="70" tvg-name="О! HD" tvg-chno="80",О! HD
 https://etm.etmedia.tv/o_channel/video.m3u8
@@ -166,7 +170,7 @@ https://etm.etmedia.tv/bridge/video.m3u8
 https://etm.etmedia.tv/bridge_rock/video.m3u8
 #EXTINF:-1 tvg-id="113" tvg-name="BRIDGE Русский хит HD" tvg-chno="163",BRIDGE Русский хит HD
 https://etm.etmedia.tv/bridge_russ_hit/video.m3u8
-#EXTINF:-1 tvg-id="241" tvg-name="BRIDGE Этно HD" tvg-chno="164",BRIDGE Этно HD
+#EXTINF:-1 tvg-id="241" tvg-name="BRIDGE Лайв HD (Этно)" tvg-chno="164",BRIDGE Лайв HD (Этно)
 https://etm.etmedia.tv/bridge_etno/video.m3u8
 #EXTINF:-1 tvg-id="232" tvg-name="BRIDGE Classic" tvg-chno="165",BRIDGE Classic
 https://etm.etmedia.tv/bridge_classic/video.m3u8
@@ -274,7 +278,7 @@ https://etm.etmedia.tv/mosfilm/video.m3u8
 https://etm.etmedia.tv/mashina_vremeni_hd/video.m3u8
 #EXTINF:-1 tvg-id="301" tvg-name="Кино и Жизнь HD" tvg-chno="276",Кино и Жизнь HD
 https://etm.etmedia.tv/kino_i_zhizn/video.m3u8
-#EXTINF:-1 tvg-id="170" tvg-name="ТОЧКА.РФ (HD Life)" tvg-chno="277",ТОЧКА.РФ (HD Life)
+#EXTINF:-1 tvg-id="170" tvg-name="ТОЧКА.РФ" tvg-chno="277",ТОЧКА.РФ
 https://etm.etmedia.tv/hd_life/video.m3u8
 #EXTINF:-1 tvg-id="287" tvg-name="LEOMAX24 HD" tvg-chno="278",LEOMAX24 HD
 https://etm.etmedia.tv/leomax24_hd/video.m3u8
@@ -360,7 +364,7 @@ https://etm.etmedia.tv/domashniy_spb/video.m3u8
 https://etm.etmedia.tv/mir_spb/video.m3u8
 #EXTINF:-1 tvg-id="208" tvg-name="ТНТ (СПб)" tvg-chno="354",ТНТ (СПб)
 https://etm.etmedia.tv/tnt_spb/video.m3u8
-#EXTINF:-1 tvg-id="209" tvg-name="Женский журнал HD (Women's Magazine)" tvg-chno="356",Женский журнал HD (Women's Magazine)
+#EXTINF:-1 tvg-id="209" tvg-name="Женский журнал HD" tvg-chno="356",Женский журнал HD
 https://etm.etmedia.tv/womens_magazine_hd/video.m3u8
 #EXTINF:-1 tvg-id="210" tvg-name="Big Planet HD" tvg-chno="358",Big Planet HD
 https://etm.etmedia.tv/big_planet_hd/video.m3u8
@@ -368,7 +372,7 @@ https://etm.etmedia.tv/big_planet_hd/video.m3u8
 https://etm.etmedia.tv/a1_hd/video.m3u8
 #EXTINF:-1 tvg-id="212" tvg-name="A2 HD" tvg-chno="362",A2 HD
 https://etm.etmedia.tv/a2_hd/video.m3u8
-#EXTINF:-1 tvg-id="221" tvg-name="СуперГерои (Канал Малыш) HD" tvg-chno="370",СуперГерои (Канал Малыш) HD
+#EXTINF:-1 tvg-id="221" tvg-name="СуперГерои HD" tvg-chno="370",СуперГерои HD
 https://etm.etmedia.tv/SuperGeroi/video.m3u8
 #EXTINF:-1 tvg-id="228" tvg-name="Победа HD" tvg-chno="380",Победа HD
 https://etm.etmedia.tv/pobeda_hd/video.m3u8
