@@ -118,6 +118,8 @@ https://etm.etmedia.tv/rus_illusion/video.m3u8
 https://etm.etmedia.tv/illusion_plus/video.m3u8
 #EXTINF:-1 tvg-id="89" tvg-name="Мульт" tvg-chno="118",Мульт
 https://etm.etmedia.tv/mult/video.m3u8
+#EXTINF:-1 tvg-id="319" tvg-name="Цветняшки HD" tvg-chno="119",Цветняшки HD
+https://etm.etmedia.tv/cvetnjashki/video.m3u8
 #EXTINF:-1 tvg-id="90" tvg-name="СТС Love" tvg-chno="120",СТС Love
 https://etm.etmedia.tv/ctc_love/video.m3u8
 #EXTINF:-1 tvg-id="91" tvg-name="Солнце" tvg-chno="122",Солнце
