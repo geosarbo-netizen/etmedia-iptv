@@ -194,6 +194,8 @@ https://etm.etmedia.tv/u_tv/video.m3u8
 https://etm.etmedia.tv/ru_tv/video.m3u8
 #EXTINF:-1 tvg-id="121" tvg-name="viju TV1000 HD" tvg-chno="180",viju TV1000 HD
 https://etm.etmedia.tv/tv_1000/video.m3u8
+#EXTINF:-1 tvg-id="322" tvg-name="viju TV1000 лучшее HD" tvg-chno="181",viju TV1000 лучшее HD
+https://etm.etmedia.tv/viju_tv1000_best/video.m3u8
 #EXTINF:-1 tvg-id="122" tvg-name="viju Explore HD" tvg-chno="182",viju Explore HD
 https://etm.etmedia.tv/viasat_explore/video.m3u8
 #EXTINF:-1 tvg-id="123" tvg-name="viju History HD" tvg-chno="184",viju History HD
